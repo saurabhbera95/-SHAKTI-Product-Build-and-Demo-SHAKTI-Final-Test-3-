@@ -6,7 +6,7 @@ Built following TANTRA principles (no ML black-box usage).
 
 
 
-## 🚀 Overview
+##  Overview
 The system processes multi-device time-series energy data to generate:
 
 - Grid-level signals (DEFICIT / SURPLUS / BALANCED)
@@ -19,7 +19,7 @@ The system processes multi-device time-series energy data to generate:
 
 
 
-## 🏗️ Architecture
+##  Architecture
 
 Data → Validation → Metrics → Signals → Routing → Output (JSON)
 
@@ -37,7 +37,7 @@ config/config.json
 
 Ensures scalability and governance (no hardcoding).
 
-## 📦 Project Structure
+##  Project Structure
 
 shakti_system/
 
