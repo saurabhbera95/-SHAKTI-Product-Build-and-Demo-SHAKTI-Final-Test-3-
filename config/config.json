@@ -1,0 +1,13 @@
+{
+  "thresholds": {
+    "spike_pct": 0.25
+  },
+  "bands": {
+    "efficiency": { "low": 0.1, "medium": 0.25 },
+    "renewable": { "low": 0.3, "medium": 0.5 }
+  },
+  "validation": {
+    "max_supply": 1000,
+    "max_demand": 1000
+  }
+}
